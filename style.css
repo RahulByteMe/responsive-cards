@@ -1,0 +1,179 @@
+.container{
+    /* height: 100%; */
+    /* width: 100%; */
+    background-color: white;
+    padding: 2rem 1rem;
+    max-width: 90vw;
+    margin: 0 auto;
+   
+}
+.box{
+    /* height: 100%; */
+    /* width: 90vw; */
+    padding :20px;
+    
+    background-color:aliceblue;
+    border: 2px solid white;
+   
+.header_box{
+    height: 200px;
+  
+    font-size: 1rem;
+    font-family: 'Times New Roman', Times, serif;
+
+    /* border: 2px solid black; */
+    margin-bottom: 2px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.header_box H1{
+     font-size: 2rem;
+
+}
+.main_container{
+/* border: 2px solid black; */
+display: grid;
+
+grid-template-columns: repeat(4,1fr);
+grid-template-rows: repeat(3,fr);
+gap: 10px;
+}
+
+a{
+    text-decoration: none;
+
+}
+
+.card_container{
+    overflow: hidden;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    border: 2px solid black;
+    border-radius: 8px;
+}
+
+.card_image_container{
+    position: relative;
+    overflow: hidden;
+    height: 14rem;
+}
+.card_image{
+    object-fit: cover;
+    object-position: center;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+
+}
+.card_title{
+    padding: 1.5rem;
+      font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.rem;
+    
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.card_title h2{
+    color: rgb(57, 54, 54);
+    /* font-size: 1rem;
+    /* font-weight: 600; */
+    margin-bottom: 0.6rem; 
+    
+}
+.card_title h2:hover{
+    color: rgb(68, 68, 197);
+}
+.card_title p{
+    color: rgb(73, 72, 72);
+    font-size: 1rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+.card_container:hover .card_image{
+    transform: scale(1.1);
+    transition-duration: 200ms;
+}
+
+.card_footer{
+    display: flex;
+    justify-content: space-between;
+    /* flex-direction: row; */
+}
+
+.leftbox{
+    width: 200px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.leftbox img{
+    height: 50px;
+    border: 2px solid rgb(86, 83, 83);
+    background-color: rgb(220, 218, 218);
+    border-radius: 50%;
+}
+
+.rightbox{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+   
+}
+  .rightbox p{
+      color: rgb(73, 72, 72);
+    font-size: 1rem;
+    font-family: 'Times New Roman', Times, serif;
+    margin-right: 10px ;
+    border: 2px solid rgb(86, 83, 83);
+    border-radius: 3px;
+    line-height: 1.3rem;
+    /* height: 50px; */
+    padding: 0.25rem 0.5rem
+  
+}
+.r_leftbox{
+    
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    
+    
+ 
+}
+.r_leftbox h2{
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 0;
+
+    }
+    .r_leftbox p{
+        margin-top: 0;
+        color: rgb(75, 73, 73);
+        font-size: 1.1rem;
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+    /* for different devices cconfiguration */
+    /* generated using chatgpt */
+
+    @media (max-width: 600px) {
+  .main_container { grid-template-columns: 1fr; }
+  .card_footer { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  .leftbox { flex-direction: row; gap: 0.5rem; }
+  .card_title h2 { font-size: 1.1rem; }
+  .card_title p, .rightbox p { font-size: 0.95rem; }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .main_container { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1025px) {
+  .main_container { grid-template-columns: repeat(4, 1fr); }
+}
+
+
